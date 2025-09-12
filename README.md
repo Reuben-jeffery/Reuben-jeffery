@@ -1,22 +1,21 @@
 <h1 align="center">Hi 👋, I'm Reuben Jeffery Ofuafo (CodeRonin)</h1>
 <h3 align="center">A Data Engineer in training | Passionate about Python, Flask/Django, AWS, and building scalable data pipelines</h3>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/26AHONQ79FdWZhAI0/giphy.gif" alt="Data Cloud GIF" width="400"/>
+<p align="right">
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500">
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=Reuben-jeffery&label=Profile%20views&color=0e75b6&style=flat" alt="Reuben-jeffery" />
 </p>
 
-<p>
+## 👨‍💻 About Me
 - 🔭 **Currently working on:** Building and orchestrating data pipelines using Python, SQL, and AWS  
 - 🌱 **Currently learning:** Django, advanced data engineering concepts, and cloud automation  
 - 👯 **Looking to collaborate on:** Data engineering, ETL, and cloud projects  
-- 👨‍💻 **Projects:** [GitHub Repo](https://github.com/Reuben-jeffery)  
 - 📫 **Reach me at:** reubenjeffery47@gmail.com  
-- 📄 **Experience:** [LinkedIn](https://www.linkedin.com/in/jeffery-ofuafo-reuben-79bba5165)
-</p>
+- 📄 **Experience & connections:** [LinkedIn](https://www.linkedin.com/in/jeffery-ofuafo-reuben-79bba5165)  
+- 👨‍💻 **Projects repository:** [GitHub](https://github.com/Reuben-jeffery?tab=repositories)
 
 ## 🤝 Connect With Me
 <p align="center">
@@ -25,16 +24,15 @@
 </p>
 
 ## 🔧 Technologies & Tools
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height=25/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height=25/>
-</p>
+![](https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazon-aws&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Code-SQL-informational?style=flat&logo=mysql&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Framework-Flask-informational?style=flat&logo=flask&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Framework-Django-informational?style=flat&logo=django&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/VCS-Git-informational?style=flat&logo=git&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/Container-Docker-informational?style=flat&logo=docker&logoColor=white&color=2bbc8a)
+![](https://img.shields.io/badge/CI/CD-GitHub_Actions-informational?style=flat&logo=github-actions&logoColor=white&color=2bbc8a)
 
 ## 🗄️ Databases
 <p>
@@ -55,6 +53,6 @@
 When I'm not coding or learning new data engineering skills, I spend my time exploring my passion for **photography and videography**. I love capturing moments and experimenting with **gimbal shots, framing, and motion storytelling**.
 </p>
 
-<p align="left">
-  <img src="https://media.giphy.com/media/3oKIPwoeGErMmaI43C/giphy.gif" alt="Photography GIF" width="300"/>
+<p align="center">
+  <img src="https://media.giphy.com/media/l0MYyda5I5Xl3yb6U/giphy.gif" alt="Photography GIF" width="400"/>
 </p>
