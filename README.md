@@ -53,6 +53,3 @@
 When I'm not coding or learning new data engineering skills, I spend my time exploring my passion for **photography and videography**. I love capturing moments and experimenting with **gimbal shots, framing, and motion storytelling**.
 </p>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/l0MYyda5I5Xl3yb6U/giphy.gif" alt="Photography GIF" width="400"/>
-</p>
