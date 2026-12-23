@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Animated data pipeline: sources to S3 data lake to transform to warehouse to dashboards, running on AWS with Docker and CI/CD">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2bbc8a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16313b"/>
+      <stop offset="100%" stop-color="#0f2129"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .title  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .step   { font-size: 11px; font-weight: 700; fill: #2bbc8a; letter-spacing: 2px; }
+      .sub    { font-size: 12px; fill: #9fc3bb; }
+      .cloud  { font-size: 13px; font-weight: 600; fill: #9fc3bb; letter-spacing: 1px; }
+      .box    { fill: url(#node); stroke: #2bbc8a; stroke-opacity: .55; stroke-width: 1.5; }
+      .icon   { fill: none; stroke: #38bdf8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .iconf  { fill: #38bdf8; }
+      .wire   { stroke: #2bbc8a; stroke-opacity: .35; stroke-width: 2; fill: none; }
+      .gear   { transform-box: fill-box; transform-origin: center; animation: spin 6s linear infinite; }
+      .bar    { transform-box: fill-box; transform-origin: bottom; animation: grow 2.4s ease-in-out infinite alternate; }
+      .b2 { animation-delay: .4s; } .b3 { animation-delay: .8s; }
+      .pulse  { animation: pulse 2.4s ease-in-out infinite; }
+      .fade   { animation: fade 1s ease-out both; }
+      @keyframes spin  { to { transform: rotate(360deg); } }
+      @keyframes grow  { from { transform: scaleY(.45); } to { transform: scaleY(1); } }
+      @keyframes pulse { 0%,100% { stroke-opacity: .35; } 50% { stroke-opacity: .9; } }
+      @keyframes fade  { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="330" rx="16" fill="url(#bg)"/>
+
+  <!-- AWS boundary -->
+  <rect x="24" y="24" width="952" height="282" rx="14" fill="none" stroke="#38bdf8" stroke-opacity=".35" stroke-dasharray="6 6"/>
+  <text class="cloud" x="44" y="50">AWS CLOUD</text>
+  <text class="cloud" x="956" y="50" text-anchor="end">DOCKER  •  TERRAFORM  •  CI/CD WITH GITHUB ACTIONS</text>
+
+  <!-- wires between nodes (box centres y=150) -->
+  <path id="w1" class="wire" d="M175 150 H215"/>
+  <path id="w2" class="wire" d="M365 150 H405"/>
+  <path id="w3" class="wire" d="M555 150 H595"/>
+  <path id="w4" class="wire" d="M745 150 H785"/>
+  <g fill="#2bbc8a" opacity=".7">
+    <path d="M215 144 l8 6 -8 6z"/><path d="M405 144 l8 6 -8 6z"/>
+    <path d="M595 144 l8 6 -8 6z"/><path d="M785 144 l8 6 -8 6z"/>
+  </g>
+
+  <!-- moving data packets -->
+  <g filter="url(#glow)">
+    <circle r="4" fill="#2bbc8a"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+    <circle r="4" fill="#38bdf8"><animateMotion dur="1.2s" begin=".3s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+    <circle r="4" fill="#2bbc8a"><animateMotion dur="1.2s" begin=".6s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+    <circle r="4" fill="#38bdf8"><animateMotion dur="1.2s" begin=".9s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+  </g>
+
+  <!-- 1. Sources -->
+  <g class="fade">
+    <rect class="box" x="45" y="85" width="130" height="130" rx="12"/>
+    <g transform="translate(110 132)">
+      <circle class="icon" r="20"/>
+      <ellipse class="icon" rx="9" ry="20"/>
+      <path class="icon" d="M-20 0 H20 M-17 -10 H17 M-17 10 H17"/>
+    </g>
+    <text class="title" x="110" y="182" text-anchor="middle">APIs &amp; DBs</text>
+    <text class="sub" x="110" y="200" text-anchor="middle">raw sources</text>
+    <text class="step" x="110" y="245" text-anchor="middle">EXTRACT</text>
+  </g>
+
+  <!-- 2. S3 data lake -->
+  <g class="fade" style="animation-delay:.15s">
+    <rect class="box" x="235" y="85" width="130" height="130" rx="12"/>
+    <g transform="translate(300 132)">
+      <ellipse class="icon" cx="0" cy="-14" rx="20" ry="6"/>
+      <path class="icon" d="M-20 -14 L-15 16 Q0 22 15 16 L20 -14"/>
+      <path class="icon" d="M-17 2 Q0 8 17 2" stroke-opacity=".6"/>
+    </g>
+    <text class="title" x="300" y="182" text-anchor="middle">Amazon S3</text>
+    <text class="sub" x="300" y="200" text-anchor="middle">data lake</text>
+    <text class="step" x="300" y="245" text-anchor="middle">LAND</text>
+  </g>
+
+  <!-- 3. Transform -->
+  <g class="fade" style="animation-delay:.3s">
+    <rect class="box" x="425" y="85" width="130" height="130" rx="12"/>
+    <g transform="translate(490 132)">
+      <g class="gear">
+        <circle r="15" fill="none" stroke="#38bdf8" stroke-width="7" stroke-dasharray="5.9 5.9"/>
+        <circle r="13" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+        <circle r="5" class="icon"/>
+      </g>
+    </g>
+    <text class="title" x="490" y="182" text-anchor="middle">Transform</text>
+    <text class="sub" x="490" y="200" text-anchor="middle">Python • SQL • Pandas</text>
+    <text class="step" x="490" y="245" text-anchor="middle">CLEAN &amp; MODEL</text>
+  </g>
+
+  <!-- 4. Warehouse -->
+  <g class="fade" style="animation-delay:.45s">
+    <rect class="box" x="615" y="85" width="130" height="130" rx="12"/>
+    <g transform="translate(680 132)">
+      <ellipse class="icon" cx="0" cy="-16" rx="18" ry="6"/>
+      <path class="icon" d="M-18 -16 V16 Q0 26 18 16 V-16"/>
+      <path class="icon" d="M-18 -5 Q0 5 18 -5 M-18 6 Q0 16 18 6"/>
+    </g>
+    <text class="title" x="680" y="182" text-anchor="middle">Warehouse</text>
+    <text class="sub" x="680" y="200" text-anchor="middle">PostgreSQL / RDS</text>
+    <text class="step" x="680" y="245" text-anchor="middle">LOAD</text>
+  </g>
+
+  <!-- 5. Dashboards -->
+  <g class="fade" style="animation-delay:.6s">
+    <rect class="box" x="805" y="85" width="130" height="130" rx="12"/>
+    <g transform="translate(870 132)">
+      <path class="icon" d="M-22 20 H22"/>
+      <rect class="iconf bar" x="-16" y="-4" width="8" height="22" rx="1.5"/>
+      <rect class="iconf bar b2" x="-4" y="-16" width="8" height="34" rx="1.5"/>
+      <rect class="iconf bar b3" x="8" y="-9" width="8" height="27" rx="1.5"/>
+    </g>
+    <text class="title" x="870" y="182" text-anchor="middle">Dashboards</text>
+    <text class="sub" x="870" y="200" text-anchor="middle">Streamlit • BI</text>
+    <text class="step" x="870" y="245" text-anchor="middle">SERVE</text>
+  </g>
+
+  <!-- orchestration bar -->
+  <path class="wire pulse" d="M110 262 V275 H870 V262" stroke="#38bdf8"/>
+  <rect x="395" y="264" width="210" height="24" rx="12" fill="#0f2129" stroke="url(#accent)" stroke-width="1.5"/>
+  <text class="sub" x="500" y="281" text-anchor="middle" style="fill:#ffffff;font-weight:600">Orchestrated &amp; monitored</text>
+</svg>

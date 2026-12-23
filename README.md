@@ -20,8 +20,6 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding" width="380" />
-
 I'm a **Data Engineer in training** who enjoys turning messy, raw data into clean, reliable datasets that people can actually trust. I care about pipelines that are **automated, observable, and built to scale**.
 
 - 🔭 **Currently working on:** building and orchestrating data pipelines with Python, SQL and AWS
@@ -31,24 +29,15 @@ I'm a **Data Engineer in training** who enjoys turning messy, raw data into clea
 - 📫 **Reach me at:** [reubenjeffery47@gmail.com](mailto:reubenjeffery47@gmail.com)
 - ⚡ **Fun fact:** when I'm not moving data, I'm behind a camera 🎥
 
-<br clear="right" />
+<p align="center">
+  <img src="./assets/pipeline.svg" alt="Animated data pipeline: APIs and databases to Amazon S3 to transform to warehouse to dashboards, on AWS" width="100%" />
+</p>
 
 ---
 
 ## 🏗️ Data Engineering
 
-<p>I design pipelines that move data from source systems to analytics-ready storage. A typical flow I build looks like this:</p>
-
-```mermaid
-flowchart LR
-    A[(APIs / Databases / Files)] -->|Extract| B[Python Ingestion]
-    B -->|Land raw data| C[(Amazon S3<br/>Data Lake)]
-    C -->|Transform & clean| D[SQL / Pandas / PySpark]
-    D -->|Load| E[(PostgreSQL / Data Warehouse)]
-    E --> F[📊 Dashboards & Analytics]
-    G[⏱️ Orchestration & Scheduling] -.-> B
-    G -.-> D
-```
+I design pipelines that move data from source systems to analytics-ready storage, like the flow pictured above: **extract → land → transform → load → serve**.
 
 **What I focus on**
 
@@ -79,6 +68,21 @@ I don't just write pipelines. I also deploy, automate and run them in the cloud.
 <p align="left">
   <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,bash,git,github&perline=10" alt="Cloud and DevOps stack" />
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Reuben-jeffery/eks-microservices-platform"><img src="./assets/projects/eks-microservices-platform.svg" alt="eks-microservices-platform" width="49%" /></a>
+  <a href="https://github.com/Reuben-jeffery/toga-runway-aws"><img src="./assets/projects/toga-runway-aws.svg" alt="toga-runway-aws" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Reuben-jeffery/weather-pipeline"><img src="./assets/projects/weather-pipeline.svg" alt="weather-pipeline" width="49%" /></a>
+  <a href="https://github.com/Reuben-jeffery/news-sentiment-analyzer"><img src="./assets/projects/news-sentiment-analyzer.svg" alt="news-sentiment-analyzer" width="49%" /></a>
+</p>
+
+<p align="center"><a href="https://github.com/Reuben-jeffery?tab=repositories">See all repositories →</a></p>
 
 ---
 
@@ -120,13 +124,13 @@ I don't just write pipelines. I also deploy, automate and run them in the cloud.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Reuben-jeffery&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=Reuben-jeffery&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="./assets/stats.svg" alt="GitHub stats" height="180" />
+  <img src="./assets/top-langs.svg" alt="Most used languages" height="180" />
 </p>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Reuben-jeffery&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="./assets/streak.svg" alt="Contribution streak" width="810" />
 </p>
+<p align="center"><sub>Cards refresh automatically every 3 hours via GitHub Actions.</sub></p>
 
 ---
 

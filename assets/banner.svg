@@ -22,12 +22,12 @@
   <rect width="1000" height="260" fill="url(#bg)"/>
   <!-- subtle pipeline nodes -->
   <g opacity="0.25" stroke="#2bbc8a" stroke-width="2" fill="none">
-    <path class="flow" d="M40 60 H180 V110 H300"/>
-    <path class="flow" d="M960 200 H820 V150 H700"/>
+    <path class="flow" d="M40 60 H150 V110 H210"/>
+    <path class="flow" d="M960 200 H850 V150 H790"/>
     <circle cx="40" cy="60" r="6" fill="#2bbc8a"/>
-    <circle cx="300" cy="110" r="6" fill="#2bbc8a"/>
+    <circle cx="210" cy="110" r="6" fill="#2bbc8a"/>
     <circle cx="960" cy="200" r="6" fill="#38bdf8" stroke="#38bdf8"/>
-    <circle cx="700" cy="150" r="6" fill="#38bdf8" stroke="#38bdf8"/>
+    <circle cx="790" cy="150" r="6" fill="#38bdf8" stroke="#38bdf8"/>
   </g>
   <text class="title fade" x="500" y="118" text-anchor="middle">Reuben Jeffery Ofuafo</text>
   <rect class="fade2" x="420" y="136" width="160" height="4" rx="2" fill="url(#accent)"/>

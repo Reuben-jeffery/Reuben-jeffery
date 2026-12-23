@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="175" viewBox="0 0 900 175" role="img" aria-label="Contribution Streak">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/><stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2bbc8a"/><stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 18px; font-weight: 700; fill: #2bbc8a; }
+      .label { font-size: 14px; fill: #9fc3bb; }
+      .value { font-size: 15px; font-weight: 700; fill: #ffffff; }
+      .big   { font-size: 30px; font-weight: 800; fill: #ffffff; }
+      .small { font-size: 12px; fill: #9fc3bb; }
+      .fade  { animation: fade .8s ease-out both; }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="174" rx="12" fill="url(#bg)" stroke="#2bbc8a" stroke-opacity="0.35"/>
+  <text class="title" x="24" y="36">Contribution Streak</text>
+  <rect x="24" y="46" width="48" height="3" rx="1.5" fill="url(#accent)"/>
+  <g class="fade" style="animation-delay:0.00s"><text class="big" x="166.0" y="104" text-anchor="middle" style="fill:#ffffff">186</text><text class="label" x="166.0" y="130" text-anchor="middle">Total Contributions</text><text class="small" x="166.0" y="150" text-anchor="middle">Jan 1, 2025 – Present</text></g>
+  <line x1="308" y1="72" x2="308" y2="150" stroke="#9fc3bb" stroke-opacity="0.25"/>
+  <g class="fade" style="animation-delay:0.15s"><text class="big" x="450.0" y="104" text-anchor="middle" style="fill:#2bbc8a">1 day</text><text class="label" x="450.0" y="130" text-anchor="middle">Current Streak</text><text class="small" x="450.0" y="150" text-anchor="middle">Dec 23, 2026</text></g>
+  <line x1="592" y1="72" x2="592" y2="150" stroke="#9fc3bb" stroke-opacity="0.25"/>
+  <g class="fade" style="animation-delay:0.30s"><text class="big" x="734.0" y="104" text-anchor="middle" style="fill:#ffffff">3 days</text><text class="label" x="734.0" y="130" text-anchor="middle">Longest Streak</text><text class="small" x="734.0" y="150" text-anchor="middle">Apr 21, 2025 – Apr 23, 2025</text></g>
+</svg>
