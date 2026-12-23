@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2bbc8a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 46px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+      .sub   { font: 500 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #cfe8e0; letter-spacing: 1px; }
+      .fade  { animation: fade 1.2s ease-out both; }
+      .fade2 { animation: fade 1.2s ease-out .5s both; }
+      .flow  { stroke-dasharray: 6 10; animation: dash 3s linear infinite; }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes dash { to { stroke-dashoffset: -64; } }
+    </style>
+  </defs>
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <!-- subtle pipeline nodes -->
+  <g opacity="0.25" stroke="#2bbc8a" stroke-width="2" fill="none">
+    <path class="flow" d="M40 60 H180 V110 H300"/>
+    <path class="flow" d="M960 200 H820 V150 H700"/>
+    <circle cx="40" cy="60" r="6" fill="#2bbc8a"/>
+    <circle cx="300" cy="110" r="6" fill="#2bbc8a"/>
+    <circle cx="960" cy="200" r="6" fill="#38bdf8" stroke="#38bdf8"/>
+    <circle cx="700" cy="150" r="6" fill="#38bdf8" stroke="#38bdf8"/>
+  </g>
+  <text class="title fade" x="500" y="118" text-anchor="middle">Reuben Jeffery Ofuafo</text>
+  <rect class="fade2" x="420" y="136" width="160" height="4" rx="2" fill="url(#accent)"/>
+  <text class="sub fade2" x="500" y="176" text-anchor="middle">Data Engineer • Cloud &amp; DevOps • Python • AWS</text>
+  <!-- wave bottom -->
+  <path d="M0 230 C 200 200, 400 260, 600 235 S 900 205, 1000 230 V260 H0 Z" fill="#2bbc8a" opacity="0.18"/>
+  <path d="M0 245 C 250 225, 450 265, 700 245 S 920 235, 1000 248 V260 H0 Z" fill="#38bdf8" opacity="0.15"/>
+</svg>

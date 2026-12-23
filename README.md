@@ -1,6 +1,6 @@
 <!-- ===================== HEADER BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Reuben%20Jeffery%20Ofuafo&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineer%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20Python%20%E2%80%A2%20AWS&descAlignY=58&descSize=18" alt="Reuben Jeffery Ofuafo banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Reuben Jeffery Ofuafo banner" width="100%" />
 </p>
 
 <p align="center">
@@ -142,5 +142,5 @@ When I'm not building pipelines, I'm exploring **photography and videography**: 
 
 <!-- ===================== FOOTER BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%" />
+  <img src="./assets/footer.svg" alt="footer" width="100%" />
 </p>
