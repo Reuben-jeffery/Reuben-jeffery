@@ -25,7 +25,7 @@ I'm a **Data Engineer in training** who enjoys turning messy, raw data into clea
 - 🔭 **Currently working on:** building and orchestrating data pipelines with Python, SQL and AWS
 - 🌱 **Currently learning:** workflow orchestration, data modelling, Django and cloud automation
 - 👯 **Open to collaborate on:** data engineering, ETL/ELT, cloud and DevOps projects
-- 💬 **Ask me about:** Python, SQL, AWS, Flask/Django, Docker
+- 💬 **Ask me about:** Python, SQL, AWS, Terraform, Kubernetes, Docker, Django
 - 📫 **Reach me at:** [reubenjeffery47@gmail.com](mailto:reubenjeffery47@gmail.com)
 - ⚡ **Fun fact:** when I'm not moving data, I'm behind a camera 🎥
 
@@ -60,13 +60,17 @@ I don't just write pipelines. I also deploy, automate and run them in the cloud.
 |---|---|
 | ☁️ **AWS Cloud** | Provisioning and working with core services: EC2, S3, IAM, Lambda, RDS, VPC |
 | 🐳 **Containerisation** | Packaging apps and data jobs with Docker for consistent environments |
-| 🔁 **CI/CD** | Automating test, build and deploy workflows with GitHub Actions |
+| 🏗️ **Infrastructure as Code** | Building whole AWS environments with Terraform: VPC, EC2, RDS, EKS, IAM ([toga-runway-aws](https://github.com/Reuben-jeffery/toga-runway-aws), [eks-microservices-platform](https://github.com/Reuben-jeffery/eks-microservices-platform)) |
+| ☸️ **Kubernetes** | Running services on AWS EKS, packaged with Helm and autoscaled with Karpenter ([eks-microservices-platform](https://github.com/Reuben-jeffery/eks-microservices-platform)) |
+| 🔁 **CI/CD** | Testing every pull request and deploying every merge with GitHub Actions, using OIDC so no AWS keys are stored in GitHub ([toga-runway-aws](https://github.com/Reuben-jeffery/toga-runway-aws)) |
+| 📈 **Monitoring & Alerting** | CloudWatch logs, metrics and alarms with SNS email alerts when something breaks ([toga-runway-aws](https://github.com/Reuben-jeffery/toga-runway-aws)) |
+| 🌐 **Web Serving** | Serving Django apps in production behind Nginx and Gunicorn ([toga-runway-aws](https://github.com/Reuben-jeffery/toga-runway-aws)) |
 | 🐧 **Linux & Scripting** | Server administration and automation with Bash |
 | 🌿 **Version Control** | Git branching workflows, pull requests and code reviews |
 | 🔐 **Security & Access** | Least-privilege IAM roles and secure handling of secrets |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,bash,git,github&perline=10" alt="Cloud and DevOps stack" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,nginx,githubactions,linux,bash,git,github&perline=10" alt="Cloud and DevOps stack" />
 </p>
 
 ---
@@ -105,6 +109,16 @@ I don't just write pipelines. I also deploy, automate and run them in the cloud.
   <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logoColor=white" alt="Amazon S3" />
   <img src="https://img.shields.io/badge/AWS%20Glue-8C4FFF?style=for-the-badge&logoColor=white" alt="AWS Glue" />
   <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=for-the-badge&logoColor=white" alt="AWS Lambda" />
+</p>
+
+**Cloud & DevOps**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Amazon%20CloudWatch-FF4F8B?style=for-the-badge&logoColor=white" alt="Amazon CloudWatch" />
 </p>
 
 **Databases**
