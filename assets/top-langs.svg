@@ -22,17 +22,17 @@
   <rect x="24" y="46" width="48" height="3" rx="1.5" fill="url(#accent)"/>
   <clipPath id="bar"><rect x="24" y="70" width="392" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="70" width="312.13" height="10" fill="#3572A5"/>
-    <rect x="335.63" y="70" width="49.71" height="10" fill="#e34c26"/>
-    <rect x="384.84" y="70" width="16.55" height="10" fill="#f1e05a"/>
-    <rect x="400.89" y="70" width="7.47" height="10" fill="#844FBA"/>
-    <rect x="407.86" y="70" width="5.17" height="10" fill="#663399"/>
-    <rect x="412.54" y="70" width="2.88" height="10" fill="#89e051"/>
+    <rect x="24.00" y="70" width="311.11" height="10" fill="#3572A5"/>
+    <rect x="334.61" y="70" width="49.71" height="10" fill="#e34c26"/>
+    <rect x="383.81" y="70" width="16.55" height="10" fill="#f1e05a"/>
+    <rect x="399.87" y="70" width="8.76" height="10" fill="#844FBA"/>
+    <rect x="408.13" y="70" width="5.17" height="10" fill="#663399"/>
+    <rect x="412.80" y="70" width="2.61" height="10" fill="#89e051"/>
   </g>
-  <g class="fade" style="animation-delay:0.00s"><circle cx="30" cy="107" r="5" fill="#3572A5"/><text class="label" x="42" y="112">Python</text><text class="value" x="212" y="112" text-anchor="end">79.5%</text></g>
+  <g class="fade" style="animation-delay:0.00s"><circle cx="30" cy="107" r="5" fill="#3572A5"/><text class="label" x="42" y="112">Python</text><text class="value" x="212" y="112" text-anchor="end">79.2%</text></g>
   <g class="fade" style="animation-delay:0.10s"><circle cx="230" cy="107" r="5" fill="#e34c26"/><text class="label" x="242" y="112">HTML</text><text class="value" x="412" y="112" text-anchor="end">12.6%</text></g>
   <g class="fade" style="animation-delay:0.20s"><circle cx="30" cy="137" r="5" fill="#f1e05a"/><text class="label" x="42" y="142">JavaScript</text><text class="value" x="212" y="142" text-anchor="end">4.1%</text></g>
-  <g class="fade" style="animation-delay:0.30s"><circle cx="230" cy="137" r="5" fill="#844FBA"/><text class="label" x="242" y="142">HCL</text><text class="value" x="412" y="142" text-anchor="end">1.8%</text></g>
+  <g class="fade" style="animation-delay:0.30s"><circle cx="230" cy="137" r="5" fill="#844FBA"/><text class="label" x="242" y="142">HCL</text><text class="value" x="412" y="142" text-anchor="end">2.1%</text></g>
   <g class="fade" style="animation-delay:0.40s"><circle cx="30" cy="167" r="5" fill="#663399"/><text class="label" x="42" y="172">CSS</text><text class="value" x="212" y="172" text-anchor="end">1.2%</text></g>
-  <g class="fade" style="animation-delay:0.50s"><circle cx="230" cy="167" r="5" fill="#89e051"/><text class="label" x="242" y="172">Shell</text><text class="value" x="412" y="172" text-anchor="end">0.6%</text></g>
+  <g class="fade" style="animation-delay:0.50s"><circle cx="230" cy="167" r="5" fill="#89e051"/><text class="label" x="242" y="172">Shell</text><text class="value" x="412" y="172" text-anchor="end">0.5%</text></g>
 </svg>
